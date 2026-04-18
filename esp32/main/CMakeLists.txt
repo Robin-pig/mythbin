@@ -1,0 +1,30 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "core/device_info.c"
+        "core/credentials.c"
+        "mqtt/mqtt_client.c"
+        "mqtt/mqtt_commands.c"
+        "sensors/dht11.c"
+        "sensors/sensor_reader.c"
+        "display/ssd1306.c"
+        "display/display_manager.c"
+        "network/wifi_manager.c"
+        "network/reconnect.c"
+        "storage/nvs_manager.c"
+        "utils/json_helper.c"
+        "utils/time_sync.c"
+    INCLUDE_DIRS "."
+    REQUIRES
+        esp_mqtt
+        nvs_flash
+        esp_wifi
+        esp_netif
+        driver
+        i2c
+        spiffs
+        freertos
+        json
+        dht
+        ssd1306
+)

@@ -1,0 +1,37 @@
+# Build artifacts
+esp32/build/
+esp32/.espressif/
+esp32/sdkconfig.old
+*.pyc
+__pycache__/
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/vendor/
+.env
+*.log
+
+# React
+node_modules/
+dist/
+build/
+.vite/
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ESP-IDF
+esp32/build/
+esp32/.espressif/**/tools/**
+!esp32/.espressif/**/esp-idf/**
